@@ -1,4 +1,4 @@
-# EVALUCION3 - Gestión de Personas con Python y MongoDB
+# EVALUACION3 - Gestión de Personas con Python y MongoDB
 
 Este proyecto es una aplicación de consola en Python que permite gestionar una colección de personas en una base de datos MongoDB. Puedes buscar, insertar, actualizar y eliminar documentos de la colección `Personas` en la base de datos `EVALUCION3`.
 
